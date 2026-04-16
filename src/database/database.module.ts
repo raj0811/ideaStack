@@ -12,7 +12,6 @@ import { Admin, AdminSchema } from './schema/admin.schema';
   providers: [DatabaseService],
   imports: [
     // DatabaseService,
-    MongooseModule.forRoot(process.env.DB!),
     MongooseModule.forFeature([
       { name: Project.name, schema: ProjectSchema },
       { name: BoardColumn.name, schema: BoardColumnSchema },
